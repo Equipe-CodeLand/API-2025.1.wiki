@@ -3,5 +3,6 @@
 > 🔗 Links das páginas do Wiki
 > <ul>
 > <li>Sprint 1: <a href="https://github.com/Equipe-CodeLand/API-2025.1/wiki/API%E2%80%902025.1-%E2%80%90-Sprint-1">acesse aqui!</a></li>
-
+> <li>Sprint 2: <a href="https://github.com/Equipe-CodeLand/API-2025.1/wiki/API%E2%80%902025.1-%E2%80%90-Sprint-2">acesse aqui!</a></li>
+> <li>Sprint 3: <a href="https://github.com/Equipe-CodeLand/API-2025.1/wiki/API%E2%80%902025.1-%E2%80%90-Sprint-3">acesse aqui!</a></li>
 > </ul>
